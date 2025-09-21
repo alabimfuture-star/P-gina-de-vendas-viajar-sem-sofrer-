@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Viaje Sem Sofrimento - Guia Prático para Voar com Confiança</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    .section-link {
+      scroll-margin-top: 80px;
+    }
+  </style>
+</head>
+<body class="bg-white font-sans">
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="text-2xl font-bold text-blue-600">Viaje Sem Sofrimento</div>
+      <nav class="hidden md:flex space-x-4">
+        <a href="#home" class="text-gray-700 hover:text-blue-600 font-medium">Início</a>
+        <a href="#pre-trip" class="text-gray-700 hover:text-blue-600 font-medium">Antes da Viagem</a>
+        <a href="#airport" class="text-gray-700 hover:text-blue-600 font-medium">No Aeroporto</a>
+        <a href="#flight" class="text-gray-700 hover:text-blue-600 font-medium">Durante o Voo</a>
+        <a href="#arrival" class="text-gray-700 hover:text-blue-600 font-medium">Chegada</a>
+        <a href="#products" class="text-gray-700 hover:text-blue-600 font-medium">Produtos</a>
+        <a href="#cta" class="text-gray-700 hover:text-blue-600 font-medium">Garanta Já</a>
+      </nav>
+      <button class="md:hidden p-2" id="mobile-menu-button">
+        <i class="fas fa-bars text-xl"></i>
+      </button>
+    </div>
+    <div class="md:hidden bg-white border-t hidden" id="mobile-menu">
+      <div class="container mx-auto px-4 py-4 flex flex-col space-y-4">
+        <a href="#home" class="text-gray-700 hover:text-blue-600 font-medium py-2">Início</a>
+        <a href="#pre-trip" class="text-gray-700 hover:text-blue-600 font-medium py-2">Antes da Viagem</a>
+        <a href="#airport" class="text-gray-700 hover:text-blue-600 font-medium py-2">No Aeroporto</a>
+        <a href="#flight" class="text-gray-700 hover:text-blue-600 font-medium py-2">Durante o Voo</a>
+        <a href="#arrival" class="text-gray-700 hover:text-blue-600 font-medium py-2">Chegada</a>
+        <a href="#products" class="text-gray-700 hover:text-blue-600 font-medium py-2">Produtos</a>
+        <a href="#cta" class="text-gray-700 hover:text-blue-600 font-medium py-2">Garanta Já</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="section-link pt-28 pb-16 bg-gradient-to-br from-blue-50 to-indigo-100">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-center">
+          <div class="lg:w-1/2 mb-10 lg:mb-0">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-6 leading-tight">
+              Supere seu <span class="text-blue-600">medo de voar</span> e viaje com <span class="text-indigo-600">confiança e tranquilidade</span>!
+            </h1>
+            <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+              Baseado em experiências reais, este guia prático vai te ensinar como transformar ansiedade em segurança e aproveitar cada momento da sua viagem.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="#cta" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg transition duration-300 transform hover:scale-105 shadow-lg inline-block text-center">
+                Garanta seu Guia Agora
+              </a>
+              <a href="#pre-trip" class="border-2 border-blue-600 text-blue-600 font-semibold py-3 px-8 rounded-lg transition duration-300 hover:bg-blue-50 inline-block text-center">
+                Comece a Ler
+              </a>
+            </div>
+          </div>
+          <div class="lg:w-1/2">
+            <div class="relative">
+              <img src="https://placehold.co/600x400/4F46E5/FFFFFF?text=Guia+Viaje+Sem+Sofrimento" alt="Capa do Guia Viaje Sem Sofrimento" class="rounded-xl shadow-2xl w-full" />
+              <div class="absolute -bottom-6 -right-6 bg-white p-4 rounded-lg shadow-lg">
+                <div class="text-2xl font-bold text-blue-600">R$ 47,00</div>
+                <div class="text-sm text-gray-500 line-through">R$ 97,00</div>
+                <div class="text-xs bg-red-500 text-white px-2 py-1 rounded-full mt-1">50% OFF</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before Trip Section -->
+    <section id="pre-trip" class="section-link py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">✈️ Antes da Viagem: A Base de Tudo</h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            A viagem não começa quando você entra no avião, mas muito antes. É na preparação que se define se tudo será tranquilo ou um perrengue.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="bg-blue-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-blue-800 mb-3">Bagagem</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Bagagem de mão: até 10kg</li>
+              <li>• Despachada: até 23kg</li>
+              <li>• Sempre pese em casa antes de sair</li>
+              <li>• Leve muda de roupa na bagagem de mão</li>
+            </ul>
+          </div>
+          <div class="bg-green-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-green-800 mb-3">Documentos</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Voos nacionais: RG ou CNH válidos</li>
+              <li>• Internacionais: passaporte com 6 meses de validade</li>
+              <li>• Consulte exigências de visto e vacinas</li>
+              <li>• Mantenha cópias digitais dos documentos</li>
+            </ul>
+          </div>
+          <div class="bg-purple-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-purple-800 mb-3">Passagens</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Use Google Flights e Skyscanner</li>
+              <li>• Ative alertas de preço 2-3 meses antes</li>
+              <li>• Compre direto no site da companhia aérea</li>
+              <li>• Para tranquilidade, evite sites duvidosos</li>
+            </ul>
+          </div>
+          <div class="bg-yellow-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-yellow-800 mb-3">Preparação Física</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Durma bem na noite anterior</li>
+              <li>• Coma de forma leve</li>
+              <li>• Mantenha-se hidratado</li>
+              <li>• Pratique técnicas de respiração</li>
+            </ul>
+          </div>
+          <div class="bg-pink-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-pink-800 mb-3">Preparação Mental</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Prepare-se para mudanças</li>
+              <li>• Mantenha expectativas realistas</li>
+              <li>• Substitua pensamentos negativos por positivos</li>
+              <li>• Lembre-se: corpo e mente preparados = viagem tranquila</li>
+            </ul>
+          </div>
+          <div class="bg-indigo-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-indigo-800 mb-3">Transporte ao Aeroporto</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Motorista particular ou aplicativo</li>
+              <li>• Evite excursões longas antes da viagem</li>
+              <li>• Chegue com antecedência</li>
+              <li>• Planeje seu trajeto com antecedência</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Airport Section -->
+    <section id="airport" class="section-link py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">🛬 No Aeroporto: Navegando Sem Se Perder</h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            O aeroporto tem uma lógica clara. Siga esses passos para evitar estresse e correria.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">🕒</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Chegada e Check-in</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Chegue 2h antes (nacional) ou 3h (internacional)</li>
+              <li>• Faça check-in online ainda em casa</li>
+              <li>• Use o app da companhia para acompanhar em tempo real</li>
+              <li>• Balcão ou máquinas de autoatendimento</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">🛃</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Segurança e Raio-X</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Líquidos até 100ml em voos internacionais</li>
+              <li>• Objetos cortantes são proibidos</li>
+              <li>• Eletrônicos grandes passam separados</li>
+              <li>• Mantenha tudo organizado para evitar constrangimentos</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">🚪</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Portão e Embarque</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Acompanhe os painéis constantemente</li>
+              <li>• Já quase perdi um voo por não perceber alteração</li>
+              <li>• Bagagem grande vai para o porão</li>
+              <li>• Leve fones de ouvido e um casaco (ar-condicionado é frio!)</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">🔄</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Mudança de Portão</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Acompanhe painéis e anúncios constantemente</li>
+              <li>• Ative alertas nos apps da companhia</li>
+              <li>• Em conexões curtas, avise à tripulação</li>
+              <li>• Tire prints das informações para garantir direitos</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">⏱️</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Atraso no Voo</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Atrasos acima de 1h podem dar direito a alimentação</li>
+              <li>• Cancelamento: remarque ou peça reembolso integral</li>
+              <li>• Você tem direitos! A companhia deve oferecer assistência</li>
+              <li>• Registre ocorrência e guarde protocolo</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">🧳</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Extravio de Bagagem</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Registre a ocorrência imediatamente no balcão</li>
+              <li>• Guarde sempre o protocolo para acompanhamento</li>
+              <li>• Pergunte sobre rastreamento</li>
+              <li>• Sempre coloque etiquetas com nome e telefone</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- During Flight Section -->
+    <section id="flight" class="section-link py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">💺 Durante o Voo: Transformando Medo em Tranquilidade</h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Transformar o voo em um momento tranquilo não é questão de sorte, mas de preparo. Quando você cria estratégias, o avião deixa de ser um inimigo.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="bg-blue-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-blue-800 mb-3">Técnicas para Ansiedade</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Respiração 4-7-8: inspire 4s, segure 7s, solte 8s</li>
+              <li>• Técnica do Elástico: puxe e solte levemente no braço</li>
+              <li>• Diálogo Interno Positivo: substitua "vai cair" por "isso é normal"</li>
+              <li>• Lembre-se: aeronaves suportam muito mais do que imaginamos</li>
+            </ul>
+          </div>
+          <div class="bg-green-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-green-800 mb-3">Conforto e Saúde</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Roupas leves e sem aperto, sempre com camadas</li>
+              <li>• A cada 2 horas, levante e estique as pernas</li>
+              <li>• Máscara e tampões de ouvido fazem toda a diferença</li>
+              <li>• Leve garrafinha vazia e encha após o raio-X</li>
+            </ul>
+          </div>
+          <div class="bg-purple-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-purple-800 mb-3">Barulhos e Turbulência</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Motores fazem mais barulho em potência máxima</li>
+              <li>• Pressão nos ouvidos é normal e dura poucos minutos</li>
+              <li>• Turbulência: pense como um ônibus em rua esburacada</li>
+              <li>• Estalos e rangidos vêm de ajustes nas asas e sistemas internos</li>
+            </ul>
+          </div>
+          <div class="bg-yellow-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-yellow-800 mb-3">Kit de Emergência Pessoal</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Medicamentos de uso pessoal</li>
+              <li>• Água e lanche leve</li>
+              <li>• Carregador portátil</li>
+              <li>• Documentos sempre à mão</li>
+              <li>• Contatos da companhia aérea salvos</li>
+            </ul>
+          </div>
+          <div class="bg-pink-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-pink-800 mb-3">Problemas Comuns</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Mudança de Portão: acompanhe painéis e apps</li>
+              <li>• Voo Atrasado: direito a alimentação e compensação</li>
+              <li>• Overbooking: direito a realocação em outro voo</li>
+              <li>• Bagagem Perdida: registre ocorrência imediatamente</li>
+            </ul>
+          </div>
+          <div class="bg-indigo-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-indigo-800 mb-3">Jet Lag e Descanso</h3>
+            <ul class="text-gray-700 space-y-2">
+              <li>• Ajuste o horário de sono antes da viagem</li>
+              <li>• No avião, tente dormir em períodos estratégicos</li>
+              <li>• Use máscara de dormir e tampões de ouvido</li>
+              <li>• Reserve o primeiro dia no destino só para descansar</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Arrival Section -->
+    <section id="arrival" class="section-link py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">🌍 Chegada no Destino: O Início da Verdadeira Aventura</h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            A verdadeira viagem começa quando você pisa no destino preparado, confiante e pronto para viver cada momento sem sofrimento.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">🚗</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Transporte Confiável</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Apps oficiais, táxis autorizados ou motorista particular</li>
+              <li>• Evite "caronas" de desconhecidos no aeroporto</li>
+              <li>• Tenha opções extras de transporte salvas</li>
+              <li>• Verifique horários das atrações com antecedência</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">🧳</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Retirada da Bagagem</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Vá direto para a esteira indicada</li>
+              <li>• Se não aparecer, registre ocorrência imediatamente</li>
+              <li>• Sempre coloque etiquetas com nome e telefone</li>
+              <li>• Dentro e fora da mala</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">🍽️</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Alimentação Segura</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Escolha restaurantes bem avaliados</li>
+              <li>• Opte por refeições leves nos primeiros dias</li>
+              <li>• Carregue lanches e água sempre</li>
+              <li>• Localize farmácias próximas antes de sair</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">🗺️</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Passeios Inteligentes</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Prefira grupos pequenos ou passeios individuais</li>
+              <li>• Chegue cedo em atrações populares</li>
+              <li>• Use apps de transporte para criar roteiros próprios</li>
+              <li>• Contrate motorista particular para mais liberdade</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">😴</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Primeiro Dia de Descanso</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Reserve o primeiro dia apenas para descanso e adaptação</li>
+              <li>• Não tente encaixar mil passeios logo na chegada</li>
+              <li>• Ajuste-se ao fuso horário gradualmente</li>
+              <li>• Permita-se relaxar e absorver o novo ambiente</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-3xl mb-4">📱</div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Preparação Local</h3>
+            <ul class="text-gray-600 space-y-2">
+              <li>• Baixe mapas offline e apps de transporte antes de sair</li>
+              <li>• Tenha contatos de emergência locais salvos</li>
+              <li>• Carregue sempre um pouco de dinheiro local</li>
+              <li>• Verifique horários das atrações com antecedência</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section-link py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">🛍️ Produtos Essenciais para uma Viagem sem Estresse</h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Além de planejamento e preparo mental, alguns itens podem transformar completamente a experiência de viagem.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">🎧 Fones com Cancelamento de Ruído</h3>
+            <p class="text-gray-600 mb-4">Reduz barulhos da cabine, turbulência e conversas ao redor. Cria um ambiente silencioso e relaxante.</p>
+            <a href="#" class="text-blue-600 font-medium">Link aqui →</a>
+          </div>
+          <div class="bg-gradient-to-br from-green-50 to-teal-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">⚖️ Balança de Bagagem Digital</h3>
+            <p class="text-gray-600 mb-4">Permite conferir o peso da mala antes do aeroporto. Evita surpresas e taxas extras.</p>
+            <a href="#" class="text-blue-600 font-medium">Link aqui →</a>
+          </div>
+          <div class="bg-gradient-to-br from-purple-50 to-pink-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">🔌 Adaptador de Tomada Universal</h3>
+            <p class="text-gray-600 mb-4">Um único adaptador compatível com diversos países. Evita estresse ao chegar no destino.</p>
+            <a href="#" class="text-blue-600 font-medium">Link aqui →</a>
+          </div>
+          <div class="bg-gradient-to-br from-yellow-50 to-orange-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">💊 Kit de Primeiros Socorros</h3>
+            <p class="text-gray-600 mb-4">Itens básicos para emergências leves. Reduz o medo de passar mal durante a viagem.</p>
+            <a href="#" class="text-blue-600 font-medium">Link aqui →</a>
+          </div>
+          <div class="bg-gradient-to-br from-pink-50 to-red-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">🛏️ Travesseiro de Pescoço + Máscara</h3>
+            <p class="text-gray-600 mb-4">Oferece conforto total para cochilar mesmo em voos longos. Apoia a cervical e bloqueia a luz.</p>
+            <a href="#" class="text-blue-600 font-medium">Link aqui →</a>
+          </div>
+          <div class="bg-gradient-to-br from-indigo-50 to-blue-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">🔋 Powerbank (Carregador Portátil)</h3>
+            <p class="text-gray-600 mb-4">Mantém seus dispositivos sempre carregados. Ter o celular ativo garante acesso a aplicativos e distrações.</p>
+            <a href="#" class="text-blue-600 font-medium">Link aqui →</a>
+          </div>
+        </div>
+        <div class="mt-12 bg-blue-600 text-white rounded-xl p-8 text-center">
+          <h3 class="text-2xl font-bold mb-4">Bônus Exclusivo!</h3>
+          <p class="text-lg mb-6">Adquira agora e receba gratuitamente:</p>
+          <div class="grid md:grid-cols-3 gap-6 text-left">
+            <div>
+              <h4 class="font-bold text-xl mb-2">📱 Checklist Digital</h4>
+              <p class="opacity-90">Lista prática para não esquecer nada importante</p>
+            </div>
+            <div>
+              <h4 class="font-bold text-xl mb-2">🗺️ Mapas Offline</h4>
+              <p class="opacity-90">Apps essenciais para navegar sem internet</p>
+            </div>
+            <div>
+              <h4 class="font-bold text-xl mb-2">🆘 Contatos de Emergência</h4>
+              <p class="opacity-90">Números úteis para qualquer imprevisto</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="section-link py-16 bg-gradient-to-r from-blue-600 to-indigo-700 text-white">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto text-center">
+          <h2 class="text-3xl md:text-4xl font-bold mb-6">Pronto para transformar sua próxima viagem?</h2>
+          <p class="text-xl mb-8 opacity-90">
+            Não deixe o medo impedir você de viver experiências incríveis. Adquira agora o guia completo "Viajar Sem Sofrimento" e comece sua jornada com confiança!
+          </p>
+          <div class="bg-white text-gray-800 rounded-xl p-8 mb-8 shadow-xl">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+              <div class="mb-4 md:mb-0">
+                <h3 class="text-2xl font-bold">Viajar Sem Sofrimento</h3>
+                <p class="text-gray-600">Guia Prático para Voar com Confiança - Por Valter Carlos Dias Junior</p>
+              </div>
+              <div class="text-center md:text-right">
+                <div class="text-3xl font-bold text-red-600 line-through">R$ 97,00</div>
+                <div class="text-4xl font-bold text-green-600">R$ 47,00</div>
+                <div class="text-sm bg-red-500 text-white px-3 py-1 rounded-full inline-block mt-2">50% OFF - OFERTA POR TEMPO LIMITADO</div>
+              </div>
+            </div>
+          </div>
+          <form id="email-form" class="max-w-md mx-auto">
+            <div class="mb-6">
+              <input type="email" placeholder="Seu melhor e-mail" required class="w-full px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-300" />
+            </div>
+            <button type="submit" class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105 shadow-lg">
+              QUERO MEU GUIA AGORA!
+            </button>
+            <p class="text-sm opacity-80 mt-4">Garantia de 7 dias - Se não gostar, devolvemos seu dinheiro!</p>
+          </form>
+          <div class="mt-8 flex flex-wrap justify-center gap-4 text-sm opacity-90">
+            <div class="flex items-center">
+              <i class="fas fa-shield-alt mr-2"></i> Pagamento seguro
+            </div>
+            <div class="flex items-center">
+              <i class="fas fa-heart mr-2"></i> Satisfação garantida
+            </div>
+            <div class="flex items-center">
+              <i class="fas fa-bolt mr-2"></i> Acesso imediato
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-12">
+    <div class="container mx-auto px-4 text-center">
+      <h3 class="text-2xl font-bold text-blue-400 mb-2">Viaje Sem Sofrimento</h3>
+      <p class="text-gray-300 mb-4">Guia Prático para Voar com Confiança</p>
+      <p class="text-gray-300 mb-2">Autor: Valter Carlos Dias Junior</p>
+      <p class="text-gray-300 mb-2">© 2025 - Todos os direitos reservados</p>
+      <p class="font-semibold mt-4">valterdiasproooo@gmail.com</p>
+      <p class="text-sm text-gray-400 mt-6">
+        Este material não substitui orientações médicas, jurídicas ou profissionais específicas. O objetivo deste guia é oferecer dicas práticas e motivacionais.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-button').addEventListener('click', function() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Form submission
+    document.getElementById('email-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const email = this.querySelector('input[type="email"]').value;
+      alert(`Parabéns! Você deu o primeiro passo para viajar sem sofrimento. Enviaremos o guia para ${email}`);
+      this.reset();
+    });
+  </script>
+</body>
+</html>
